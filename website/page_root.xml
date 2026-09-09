@@ -1,0 +1,1655 @@
+Node xml:
+<Desktop
+    nodeId="WQLkyLRf1"
+    position="absolute"
+    width="1200px"
+    height="fit-content"
+    top="0px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgb(255, 255, 255)"
+    overflow="clip"
+    layout="stack"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+>
+  <Hero
+      nodeId="kCt9TgxEJ"
+      width="100%"
+      height="100vh"
+      <!-- background color string or project color style path (if starts with /) -->
+      backgroundColor="/Background"
+      overflow="clip"
+      layout="stack"
+      padding="100px 60px 100px 60px"
+      stackDirection="horizontal"
+      stackDistribution="center"
+      stackAlignment="center"
+  >
+    <HeroCenter
+        nodeId="XM8ijoNWR"
+        width="1fr"
+        height="fit-content"
+        maxWidth="1200px"
+        zIndex="1"
+        layout="stack"
+        gap="40px"
+        stackDirection="horizontal"
+        stackDistribution="center"
+        stackAlignment="center"
+    >
+      <Stack
+          nodeId="pwoJBjfom"
+          width="1fr"
+          height="fit-content"
+          zIndex="3"
+          overflow="visible"
+          layout="stack"
+          gap="20px"
+          stackDirection="vertical"
+          stackDistribution="center"
+          stackAlignment="center"
+      >
+        <Badge
+            nodeId="CwBoKQiql"
+            width="fit-content"
+            height="fit-content"
+            <!-- background color string or project color style path (if starts with /) -->
+            backgroundColor="rgb(0, 0, 0)"
+            borderRadius="100px"
+            layout="stack"
+            gap="8px"
+            padding="6px 14px 6px 14px"
+            stackDirection="horizontal"
+            stackDistribution="center"
+            stackAlignment="center"
+        >
+          <NextGenPortableGaming
+              nodeId="T8Eu1sJTW"
+              width="fit-content"
+              height="fit-content"
+              font="Inter-Medium"
+          >
+            Next-Gen Portable Gaming
+          </NextGenPortableGaming>
+        </Badge>
+        <Headline
+            nodeId="nWKrd5THa"
+            width="100%"
+            height="fit-content"
+            layout="stack"
+            gap="2px"
+            padding="28px 0px 0px 0px"
+            stackDirection="vertical"
+            stackDistribution="start"
+            stackAlignment="start"
+        >
+          <BitStation
+              nodeId="PiUb2mkHk"
+              width="100%"
+              height="fit-content"
+              overflow="visible"
+          >
+            BIT STATION
+          </BitStation>
+          <ThePortableConsole
+              nodeId="SOZmydJi7"
+              width="100%"
+              height="fit-content"
+              <!-- project text style path, always starts with / -->
+              inlineTextStyle="/Heading 1"
+          >
+            The Portable Console
+          </ThePortableConsole>
+        </Headline>
+        <BuiltForThoseWhoNeverStopDesktopClassPowerInThePalmOfYourHan
+            nodeId="ncFlwHgH2"
+            width="61%"
+            height="fit-content"
+            maxWidth="520px"
+            <!-- project text style path, always starts with / -->
+            inlineTextStyle="/Body"
+        >
+          Built for those who never stop. Desktop-class power in the palm of your hand.
+        </BuiltForThoseWhoNeverStopDesktopClassPowerInThePalmOfYourHan>
+        <CtaRow
+            nodeId="fr1ZVbzAf"
+            width="1fr"
+            height="fit-content"
+            layout="stack"
+            gap="14px"
+            stackDirection="horizontal"
+            stackDistribution="center"
+            stackAlignment="center"
+        >
+          <FxButton
+              nodeId="undllGHPc"
+              width="170px"
+              height="45px"
+              <!-- the component id this instance uses -->
+              componentId="PzjIJavIS"
+              variant="c0fVofSD2"
+              mLHSK1Ij6="Contact Us"
+              IYxjx5pAN="/#contact-section"
+           />
+          <MicButton
+              nodeId="e1Vjg5FFd"
+              width="170px"
+              height="45px"
+              <!-- the component id this instance uses -->
+              componentId="qwZRgwdaq"
+              variant="Oewzz52p1"
+              tGrk1vxMs="Explore"
+              eaTyorxs_="/blog"
+           />
+          <OpenCart
+              nodeId="FDfeUQVkb"
+              width="46px"
+              height="46px"
+              <!-- background color string or project color style path (if starts with /) -->
+              backgroundColor="rgba(255,255,255,0.07)"
+              borderRadius="10px"
+              layout="stack"
+              padding="12px 14px 12px 14px"
+              stackDirection="horizontal"
+              stackDistribution="center"
+              stackAlignment="center"
+          >
+            <Mic
+                nodeId="cvbDoW1Yr"
+                width="46px"
+                height="46px"
+                <!-- background color string or project color style path (if starts with /) -->
+                backgroundColor="rgb(0, 0, 0)"
+                borderRadius="10px"
+                overflow="hidden"
+            >
+              <Frame
+                  nodeId="TyZNItwdY"
+                  position="absolute"
+                  width="49px"
+                  height="8px"
+                  bottom="5px"
+                  centerX="49%"
+                  <!-- background color string or project color style path (if starts with /) -->
+                  backgroundColor="rgba(189, 189, 189, 0.58)"
+                  borderRadius="105px"
+                  overflow="hidden"
+               />
+              <Frame
+                  nodeId="Uk0m32GoL"
+                  position="absolute"
+                  width="49px"
+                  height="5px"
+                  bottom="6px"
+                  centerX="46%"
+                  <!-- background color string or project color style path (if starts with /) -->
+                  backgroundColor="rgba(214, 214, 214, 0.36)"
+                  borderRadius="0px"
+                  overflow="hidden"
+               />
+              <Frame
+                  nodeId="nFww4EecP"
+                  position="absolute"
+                  width="46px"
+                  height="6px"
+                  bottom="2px"
+                  centerX="50%"
+                  <!-- background color string or project color style path (if starts with /) -->
+                  backgroundColor="rgba(201, 201, 201, 0.55)"
+                  borderRadius="0px"
+                  zIndex="3"
+                  overflow="hidden"
+               />
+              <Frame
+                  nodeId="q7HzzDhVi"
+                  position="absolute"
+                  width="46px"
+                  height="14px"
+                  top="-1px"
+                  left="0px"
+                  <!-- background color string or project color style path (if starts with /) -->
+                  backgroundColor="rgba(179, 179, 179, 0.36)"
+                  borderRadius="114px"
+                  overflow="hidden"
+              >
+                <Frame
+                    nodeId="eTtqYH6JD"
+                    position="absolute"
+                    width="46px"
+                    height="6px"
+                    right="-8px"
+                    bottom="-3px"
+                    <!-- background color string or project color style path (if starts with /) -->
+                    backgroundColor="rgba(250, 240, 240, 0.36)"
+                    borderRadius="0px"
+                    overflow="hidden"
+                 />
+              </Frame>
+              <Frame
+                  nodeId="GfJQW95dW"
+                  position="absolute"
+                  width="46px"
+                  height="46px"
+                  top="0px"
+                  centerX="50%"
+                  borderRadius="0px"
+                  zIndex="2"
+                  overflow="hidden"
+               />
+              <Frame
+                  nodeId="qRx9lc3d6"
+                  position="absolute"
+                  width="74px"
+                  height="14px"
+                  bottom="6px"
+                  left="18px"
+                  <!-- background color string or project color style path (if starts with /) -->
+                  backgroundColor="rgba(201, 201, 201, 0.36)"
+                  borderRadius="0px"
+                  overflow="hidden"
+               />
+            </Mic>
+            <ShoppingBag
+                nodeId="h2Bp2F8OV"
+                position="absolute"
+                width="27px"
+                height="27px"
+                centerX="50%"
+                centerY="48%"
+                aspectRatio="1"
+                P_DcoRcrY="rgb(255, 255, 255)"
+                JEeZYcamG="3"
+             />
+          </OpenCart>
+        </CtaRow>
+      </Stack>
+      <ProductVisual
+          nodeId="SF4S3n090"
+          width="474px"
+          height="562px"
+          maxWidth="640px"
+          borderRadius="0px"
+          <!-- background image URL, if you pass a new image url, the image will be uploaded to Framer -->
+          backgroundImage="https://framerusercontent.com/images/nC6cHbezc9kwpsmBjAfjTgqNw.png"
+          zIndex="1"
+          overflow="visible"
+          layout="stack"
+          stackDirection="vertical"
+          stackDistribution="center"
+          stackAlignment="center"
+       />
+    </HeroCenter>
+  </Hero>
+  <ProductShowcase
+      nodeId="y2zqEsBVk"
+      width="100%"
+      height="fit-content"
+      <!-- background color string or project color style path (if starts with /) -->
+      backgroundColor="/Background 2"
+      layout="stack"
+      gap="80px"
+      padding="100px 80px 100px 80px"
+      stackDirection="horizontal"
+      stackDistribution="center"
+      stackAlignment="center"
+  >
+    <Content
+        nodeId="FeMn86EmF"
+        width="1fr"
+        height="fit-content"
+        maxWidth="1200px"
+        overflow="clip"
+        layout="stack"
+        gap="10px"
+        stackDirection="horizontal"
+        stackDistribution="center"
+        stackAlignment="center"
+    >
+      <TextColumn
+          nodeId="yaxdEWi6P"
+          width="1fr"
+          height="fit-content"
+          layout="stack"
+          gap="20px"
+          stackDirection="vertical"
+          stackDistribution="start"
+          stackAlignment="start"
+      >
+        <BitStationGx1
+            nodeId="MDH_GwMKD"
+            width="1fr"
+            height="fit-content"
+            <!-- project text style path, always starts with / -->
+            inlineTextStyle="/Overline"
+        >
+          Bit Station GX-1
+        </BitStationGx1>
+        <LimitlessPowerInYourHands
+            nodeId="aZ2DtPj_9"
+            width="1fr"
+            height="fit-content"
+            <!-- project text style path, always starts with / -->
+            inlineTextStyle="/Section 1"
+        >
+          Limitless power in your hands.
+        </LimitlessPowerInYourHands>
+        <TheBitStationGx1RedefinesPortableGamingPoweredByANextGenerat
+            nodeId="eaOatuj4u"
+            width="1fr"
+            height="fit-content"
+            <!-- project text style path, always starts with / -->
+            inlineTextStyle="/Body"
+        >
+          The Bit Station GX-1 redefines portable gaming. Powered by a next-generation chip and a high-refresh OLED display, you won’t miss a single frame.
+        </TheBitStationGx1RedefinesPortableGamingPoweredByANextGenerat>
+        <Specs
+            nodeId="O2B_xNykT"
+            width="1fr"
+            height="fit-content"
+            layout="stack"
+            gap="12px"
+            padding="8px 0px 0px 0px"
+            stackDirection="vertical"
+            stackDistribution="start"
+            stackAlignment="start"
+        >
+          <Stack
+              nodeId="RDkJs0SBX"
+              width="1fr"
+              height="fit-content"
+              layout="stack"
+              gap="10px"
+              stackDirection="horizontal"
+              stackDistribution="start"
+              stackAlignment="center"
+          >
+            <Frame
+                nodeId="rEvVbDBhb"
+                width="6px"
+                height="6px"
+                <!-- background color string or project color style path (if starts with /) -->
+                backgroundColor="/Text/Black text"
+                borderRadius="50%"
+             />
+            <7OledDisplay144Hz
+                nodeId="WQu0pLZbm"
+                width="1fr"
+                height="fit-content"
+                <!-- project text style path, always starts with / -->
+                inlineTextStyle="/Body Small"
+            >
+              7” OLED Display ��� 144Hz
+            </7OledDisplay144Hz>
+          </Stack>
+          <Stack
+              nodeId="ucZqOs17N"
+              width="1fr"
+              height="fit-content"
+              layout="stack"
+              gap="10px"
+              stackDirection="horizontal"
+              stackDistribution="start"
+              stackAlignment="center"
+          >
+            <Frame
+                nodeId="YAlu2jYPl"
+                width="6px"
+                height="6px"
+                <!-- background color string or project color style path (if starts with /) -->
+                backgroundColor="/Text/Black text"
+                borderRadius="50%"
+             />
+            <16GbRam512GbNvMeStorage
+                nodeId="aGfcrKFB2"
+                width="1fr"
+                height="fit-content"
+                <!-- project text style path, always starts with / -->
+                inlineTextStyle="/Body Small"
+            >
+              16GB RAM · 512GB NVMe Storage
+            </16GbRam512GbNvMeStorage>
+          </Stack>
+          <Stack
+              nodeId="rouhEIIAw"
+              width="1fr"
+              height="fit-content"
+              layout="stack"
+              gap="10px"
+              stackDirection="horizontal"
+              stackDistribution="start"
+              stackAlignment="center"
+          >
+            <Frame
+                nodeId="OLLRl5R3k"
+                width="6px"
+                height="6px"
+                <!-- background color string or project color style path (if starts with /) -->
+                backgroundColor="/Text/Black text"
+                borderRadius="50%"
+             />
+            <12HBattery45WFastCharging
+                nodeId="cbcEXC4IV"
+                width="1fr"
+                height="fit-content"
+                <!-- project text style path, always starts with / -->
+                inlineTextStyle="/Body Small"
+            >
+              12h Battery · 45W Fast Charging
+            </12HBattery45WFastCharging>
+          </Stack>
+          <Stack
+              nodeId="yJzhjnK3a"
+              width="1fr"
+              height="fit-content"
+              layout="stack"
+              gap="10px"
+              stackDirection="horizontal"
+              stackDistribution="start"
+              stackAlignment="center"
+          >
+            <Frame
+                nodeId="sJXOLDAIj"
+                width="6px"
+                height="6px"
+                <!-- background color string or project color style path (if starts with /) -->
+                backgroundColor="/Text/Black text"
+                borderRadius="50%"
+             />
+            <CompatibleWithPcAndroidCloudGaming
+                nodeId="othd9_b4N"
+                width="1fr"
+                height="fit-content"
+                <!-- project text style path, always starts with / -->
+                inlineTextStyle="/Body Small"
+            >
+              Compatible with PC, Android &amp; Cloud Gaming
+            </CompatibleWithPcAndroidCloudGaming>
+          </Stack>
+        </Specs>
+      </TextColumn>
+      <VisualColumn
+          nodeId="i11dvVsOs"
+          width="1fr"
+          height="fit-content"
+          layout="stack"
+          stackDirection="vertical"
+          stackDistribution="center"
+          stackAlignment="center"
+      >
+        <ProductCard
+            nodeId="EPUTd2bSk"
+            width="100%"
+            height="581px"
+            borderRadius="20px"
+            <!-- background image URL, if you pass a new image url, the image will be uploaded to Framer -->
+            backgroundImage="https://framerusercontent.com/images/FJz5OQOShkiWKWGh30Xvduzqg.jpeg"
+            overflow="clip"
+            layout="stack"
+            gap="16px"
+            stackDirection="vertical"
+            stackDistribution="center"
+            stackAlignment="center"
+         />
+      </VisualColumn>
+    </Content>
+  </ProductShowcase>
+  <Features
+      nodeId="OTddjadGK"
+      width="100%"
+      height="fit-content"
+      <!-- background color string or project color style path (if starts with /) -->
+      backgroundColor="/Background 3"
+      layout="stack"
+      gap="40px"
+      padding="80px"
+      stackDirection="vertical"
+      stackDistribution="start"
+      stackAlignment="center"
+  >
+    <WhyBitStation
+        nodeId="AiVKnr8El"
+        width="fit-content"
+        height="fit-content"
+        <!-- project text style path, always starts with / -->
+        inlineTextStyle="/Overline"
+    >
+      Why Bit Station?
+    </WhyBitStation>
+    <FeaturesGrid
+        nodeId="NlNO7Tbcl"
+        width="100%"
+        height="fit-content"
+        maxWidth="960px"
+        layout="grid"
+        gap="16px"
+        gridColumns="3"
+        gridRows="1"
+        gridAlignment="center"
+        gridColumnWidthType="minmax"
+        gridColumnWidth="200"
+        gridColumnMinWidth="180"
+        gridRowHeightType="auto"
+        gridRowHeight="200"
+    >
+      <Feature1
+          nodeId="J86UOAOsn"
+          width="1fr"
+          height="1fr"
+          <!-- background color string or project color style path (if starts with /) -->
+          backgroundColor="rgb(20, 20, 24)"
+          borderRadius="12px"
+          layout="stack"
+          gap="14px"
+          padding="28px 24px 28px 24px"
+          stackDirection="vertical"
+          stackDistribution="start"
+          stackAlignment="start"
+      >
+        <Stack
+            nodeId="rjlCRQsiE"
+            width="36px"
+            height="36px"
+            <!-- background color string or project color style path (if starts with /) -->
+            backgroundColor="rgb(0, 0, 0)"
+            borderRadius="8px"
+            layout="stack"
+            stackDirection="horizontal"
+            stackDistribution="center"
+            stackAlignment="center"
+        >
+          <Joystick
+              nodeId="qXT6iT1C5"
+              width="18px"
+              height="18px"
+              aspectRatio="1"
+              P_DcoRcrY="rgb(255, 255, 255)"
+              JEeZYcamG="2"
+           />
+        </Stack>
+        <PrecisionControl
+            nodeId="HR0_uLiQn"
+            width="1fr"
+            height="fit-content"
+        >
+          Precision Control
+        </PrecisionControl>
+        <HighPrecisionJoystickWithHapticFeedbackAndFullRangeAnalogTri
+            nodeId="O8jVupTY0"
+            width="1fr"
+            height="fit-content"
+        >
+          High-precision joystick with haptic feedback and full-range analog triggers.
+        </HighPrecisionJoystickWithHapticFeedbackAndFullRangeAnalogTri>
+      </Feature1>
+      <Feature2
+          nodeId="uuEkvEKYH"
+          width="1fr"
+          height="1fr"
+          <!-- background color string or project color style path (if starts with /) -->
+          backgroundColor="rgb(20, 20, 24)"
+          borderRadius="12px"
+          layout="stack"
+          gap="14px"
+          padding="28px 24px 28px 24px"
+          stackDirection="vertical"
+          stackDistribution="start"
+          stackAlignment="start"
+      >
+        <Stack
+            nodeId="VFDHhQrlP"
+            width="36px"
+            height="36px"
+            <!-- background color string or project color style path (if starts with /) -->
+            backgroundColor="rgb(0, 0, 0)"
+            borderRadius="8px"
+            layout="stack"
+            stackDirection="horizontal"
+            stackDistribution="center"
+            stackAlignment="center"
+        >
+          <BatteryFull
+              nodeId="y20eGZHQb"
+              width="18px"
+              height="18px"
+              aspectRatio="1"
+              P_DcoRcrY="rgb(255, 255, 255)"
+              JEeZYcamG="2"
+           />
+        </Stack>
+        <12HPlaytime
+            nodeId="iLy5mn0s_"
+            width="1fr"
+            height="fit-content"
+        >
+          12h Playtime
+        </12HPlaytime>
+        <HighDensityBatteryWith45WFastChargingAFullTripWithoutPluggin
+            nodeId="cwX_J8Li0"
+            width="1fr"
+            height="fit-content"
+        >
+          High-density battery with 45W fast charging. A full trip without plugging in.
+        </HighDensityBatteryWith45WFastChargingAFullTripWithoutPluggin>
+      </Feature2>
+      <Feature3
+          nodeId="mTC3juD_o"
+          width="1fr"
+          height="1fr"
+          <!-- background color string or project color style path (if starts with /) -->
+          backgroundColor="rgb(20, 20, 24)"
+          borderRadius="12px"
+          layout="stack"
+          gap="14px"
+          padding="28px 24px 28px 24px"
+          stackDirection="vertical"
+          stackDistribution="start"
+          stackAlignment="start"
+      >
+        <Stack
+            nodeId="xugq1acYN"
+            width="36px"
+            height="36px"
+            <!-- background color string or project color style path (if starts with /) -->
+            backgroundColor="rgb(0, 0, 0)"
+            borderRadius="8px"
+            layout="stack"
+            stackDirection="horizontal"
+            stackDistribution="center"
+            stackAlignment="center"
+        >
+          <Zap
+              nodeId="lQOJMdeaR"
+              width="18px"
+              height="18px"
+              aspectRatio="1"
+              P_DcoRcrY="rgb(255, 255, 255)"
+              JEeZYcamG="2"
+           />
+        </Stack>
+        <ExtremeSpeed
+            nodeId="r0fvK5F4M"
+            width="1fr"
+            height="fit-content"
+        >
+          Extreme Speed
+        </ExtremeSpeed>
+        <12CoreCpuWithDedicatedGpuHolds60FpsStableOnAaaTitles
+            nodeId="GzYhMlZQg"
+            width="1fr"
+            height="fit-content"
+        >
+          12-core CPU with dedicated GPU. Holds 60fps stable on AAA titles.
+        </12CoreCpuWithDedicatedGpuHolds60FpsStableOnAaaTitles>
+      </Feature3>
+    </FeaturesGrid>
+  </Features>
+  <Gallery
+      nodeId="j1baWfssq"
+      width="100%"
+      height="fit-content"
+      <!-- background color string or project color style path (if starts with /) -->
+      backgroundColor="/Background 4"
+      overflow="clip"
+      layout="stack"
+      gap="60px"
+      padding="100px 80px 100px 80px"
+      stackDirection="vertical"
+      stackDistribution="start"
+      stackAlignment="center"
+  >
+    <GalleryHeader
+        nodeId="CQZGklm9i"
+        width="100%"
+        height="fit-content"
+        maxWidth="1200px"
+        layout="stack"
+        gap="16px"
+        stackDirection="vertical"
+        stackDistribution="start"
+        stackAlignment="center"
+    >
+      <Badge
+          nodeId="QykDWisq0"
+          width="fit-content"
+          height="fit-content"
+          <!-- background color string or project color style path (if starts with /) -->
+          backgroundColor="rgb(0,0,0)"
+          borderRadius="100px"
+          layout="stack"
+          padding="6px 14px 6px 14px"
+          stackDirection="horizontal"
+          stackDistribution="center"
+          stackAlignment="center"
+      >
+        <Gallery
+            nodeId="ITbnb69Ye"
+            width="fit-content"
+            height="fit-content"
+            font="Inter-Medium"
+        >
+          Gallery
+        </Gallery>
+      </Badge>
+      <EveryAngleEveryDetail
+          nodeId="WnkG2jFYa"
+          width="100%"
+          height="fit-content"
+          <!-- project text style path, always starts with / -->
+          inlineTextStyle="/Section 2"
+      >
+        Every Angle. Every Detail.
+      </EveryAngleEveryDetail>
+      <TheBitStationGx1IsPrecisionCraftedFromAviationGradeAluminumE
+          nodeId="Z1QbgXviU"
+          width="100%"
+          height="fit-content"
+          maxWidth="500px"
+          <!-- project text style path, always starts with / -->
+          inlineTextStyle="/Body"
+      >
+        The Bit Station GX-1 is precision-crafted from aviation-grade aluminum. Explore it from every angle.
+      </TheBitStationGx1IsPrecisionCraftedFromAviationGradeAluminumE>
+    </GalleryHeader>
+    <BentoGridCreator
+        nodeId="f5A0wG8g4"
+        width="1fr"
+        height="795px"
+        maxWidth="1200px"
+        gridColumns="4"
+        gridRows="2"
+        gap="8"
+        borderRadius="24"
+        borderWidth="0"
+        borderColor="rgb(0, 0, 0)"
+        <!-- background color string or project color style path (if starts with /) -->
+        backgroundColor="rgb(0, 0, 0)"
+        grayscaleOnHover="false"
+        showOverlay="false"
+        overlayColor="rgb(0, 0, 0)"
+        overlayOpacity="0.2"
+        enableLightbox="true"
+        lightboxBackgroundColor="rgb(0, 0, 0)"
+        lightboxOpacity="1"
+        animationDuration="0.3"
+        enableSpanning="true"
+     />
+  </Gallery>
+  <Stack
+      nodeId="Ca5TZdviS"
+      width="1fr"
+      height="fit-content"
+      <!-- background color string or project color style path (if starts with /) -->
+      backgroundColor="/Background 3"
+      overflow="clip"
+      layout="stack"
+      gap="10px"
+      padding="20px 0px 20px 0px"
+      stackDirection="horizontal"
+      stackDistribution="center"
+      stackAlignment="center"
+  >
+    <AccordionTabSwitcher
+        nodeId="BZoDHe71M"
+        width="1fr"
+        height="fit-content"
+        maxWidth="1200px"
+        <!-- the component id this instance uses -->
+        componentId="UN09kmB7z"
+        variant="D_noyNMNJ"
+     />
+  </Stack>
+  <Articles
+      nodeId="B05ZwbrPB"
+      width="100%"
+      height="fit-content"
+      maxWidth="1200px"
+      <!-- background color string or project color style path (if starts with /) -->
+      backgroundColor="/Background 4"
+      layout="stack"
+      gap="60px"
+      padding="100px 80px 100px 80px"
+      stackDirection="vertical"
+      stackDistribution="start"
+      stackAlignment="center"
+  >
+    <Header
+        nodeId="pfbMfBxOW"
+        width="100%"
+        height="fit-content"
+        maxWidth="1200px"
+        layout="stack"
+        stackDirection="horizontal"
+        stackDistribution="space-between"
+        stackAlignment="center"
+    >
+      <FromTheBlog
+          nodeId="UIQePXzfz"
+          width="fit-content"
+          height="fit-content"
+          <!-- project text style path, always starts with / -->
+          inlineTextStyle="/Overline"
+      >
+        From the Blog
+      </FromTheBlog>
+      <LatestArticles
+          nodeId="VPu4_Zd_P"
+          width="fit-content"
+          height="fit-content"
+          <!-- project text style path, always starts with / -->
+          inlineTextStyle="/Section 1"
+      >
+        Latest Articles
+      </LatestArticles>
+    </Header>
+    <ArticlesList
+        nodeId="keUFC91Xu"
+        width="1fr"
+        height="fit-content"
+        maxWidth="1200px"
+        layout="grid"
+        gap="24px"
+        gridColumns="2"
+        gridRows="1"
+        gridAlignment="start"
+        gridColumnWidthType="minmax"
+        gridColumnWidth="200"
+        gridColumnMinWidth="400"
+        gridRowHeightType="fit"
+        gridRowHeight="200"
+    >
+      <ShowcaseCard
+          nodeId="GXMnuiwo1"
+          width="1fr"
+          height="fit-content"
+          <!-- the component id this instance uses -->
+          componentId="hzT2_u2VF"
+          variant="vnhDC03r7"
+          d0bfeQHR2="Bit Station — The Console That Goes Anywhere"
+          SijV6hTbB="We set out to build a gaming console for people who refuse to sit still. Here's what we learned."
+          MrrX3k3kR="We set out to build a gaming console for people who refuse to sit still. Here's what we learned."
+          l9UbGKRCV="Product"
+          vUekfE5Is="Bit Station"
+          c0fCh1uBO="Jun 2026"
+          NpsdUbv3c="Product"
+          bgG58G6ye="/blog/:slug"
+       />
+    </ArticlesList>
+  </Articles>
+  <Reviews
+      nodeId="PomFHQS61"
+      width="100%"
+      height="fit-content"
+      minHeight="700px"
+      <!-- background color string or project color style path (if starts with /) -->
+      backgroundColor="/Background 4"
+      overflow="clip"
+      layout="stack"
+      gap="60px"
+      padding="100px 80px 100px 80px"
+      stackDirection="vertical"
+      stackDistribution="start"
+      stackAlignment="center"
+  >
+    <ReviewsHeader
+        nodeId="wcPeUQMRZ"
+        width="100%"
+        height="fit-content"
+        maxWidth="1200px"
+        layout="stack"
+        gap="16px"
+        stackDirection="vertical"
+        stackDistribution="start"
+        stackAlignment="center"
+    >
+      <Stack
+          nodeId="gDjvIM_PT"
+          width="fit-content"
+          height="fit-content"
+          <!-- background color string or project color style path (if starts with /) -->
+          backgroundColor="rgb(0,0,0)"
+          borderRadius="100px"
+          layout="stack"
+          padding="6px 14px 6px 14px"
+          stackDirection="horizontal"
+          stackDistribution="center"
+          stackAlignment="center"
+      >
+        <Reviews
+            nodeId="x05AiWqOv"
+            width="fit-content"
+            height="fit-content"
+            font="Inter-Medium"
+        >
+          Reviews
+        </Reviews>
+      </Stack>
+      <WhatPlayersSay
+          nodeId="JWVlLMnEE"
+          width="100%"
+          height="fit-content"
+          <!-- project text style path, always starts with / -->
+          inlineTextStyle="/Section 2"
+      >
+        What Players Say.
+      </WhatPlayersSay>
+      <Rated495FromOver2000EarlyBackersWorldwide
+          nodeId="vCyRAAZBg"
+          width="100%"
+          height="fit-content"
+          maxWidth="500px"
+          <!-- project text style path, always starts with / -->
+          inlineTextStyle="/Body"
+      >
+        Rated 4.9/5 from over 2,000 early backers worldwide.
+      </Rated495FromOver2000EarlyBackersWorldwide>
+    </ReviewsHeader>
+    <ReviewsGrid
+        nodeId="yWB9jD3bt"
+        width="100%"
+        height="fit-content"
+        maxWidth="1200px"
+        layout="stack"
+        gap="16px"
+        stackDirection="horizontal"
+        stackDistribution="center"
+        stackAlignment="center"
+    >
+      <SwissTestimonials
+          nodeId="hgnB8eTI3"
+          width="1fr"
+          height="fit-content"
+          <!-- the component id this instance uses -->
+          componentId="OKTRyOyp2"
+          variant="uK_8OTNFV"
+          EguwHReL3="row"
+          FYg2NT3n5="80px 30px 80px 30px"
+       />
+    </ReviewsGrid>
+  </Reviews>
+  <FaQs
+      nodeId="zXg2aA22D"
+      width="100%"
+      height="fit-content"
+      <!-- background color string or project color style path (if starts with /) -->
+      backgroundColor="/Background 3"
+      overflow="clip"
+      layout="stack"
+      padding="100px 80px 100px 80px"
+      stackDirection="vertical"
+      stackDistribution="start"
+      stackAlignment="center"
+  >
+    <FaqInner
+        nodeId="Bk5z1rVNF"
+        width="100%"
+        height="fit-content"
+        maxWidth="1200px"
+        layout="stack"
+        gap="80px"
+        stackDirection="horizontal"
+        stackDistribution="start"
+        stackAlignment="start"
+    >
+      <FaqLeft
+          nodeId="keEZLVhYO"
+          width="380px"
+          height="fit-content"
+          layout="stack"
+          gap="32px"
+          stackDirection="vertical"
+          stackDistribution="start"
+          stackAlignment="start"
+      >
+        <FaQsHeader
+            nodeId="KE_njW9OM"
+            width="100%"
+            height="fit-content"
+            layout="stack"
+            gap="24px"
+            stackDirection="vertical"
+            stackDistribution="start"
+            stackAlignment="start"
+        >
+          <Stack
+              nodeId="tIq0Ui8Nt"
+              width="fit-content"
+              height="fit-content"
+              <!-- background color string or project color style path (if starts with /) -->
+              backgroundColor="rgba(255,255,255,0.06)"
+              borderRadius="100px"
+              layout="stack"
+              padding="6px 14px 6px 14px"
+              stackDirection="horizontal"
+              stackDistribution="center"
+              stackAlignment="center"
+          >
+            <FaQs
+                nodeId="qoSDWbsSG"
+                width="fit-content"
+                height="fit-content"
+                font="Inter-Medium"
+            >
+              FAQs
+            </FaQs>
+          </Stack>
+          <GotQuestions
+              nodeId="SDuMG4yEh"
+              width="100%"
+              height="fit-content"
+              <!-- project text style path, always starts with / -->
+              inlineTextStyle="/Section 1"
+          >
+            Got Questions?
+          </GotQuestions>
+        </FaQsHeader>
+        <EverythingYouNeedToKnowAboutBitStationHardwareSpecsShippingS
+            nodeId="Nt6rqQUHU"
+            width="100%"
+            height="fit-content"
+            <!-- project text style path, always starts with / -->
+            inlineTextStyle="/Body"
+        >
+          Everything you need to know about Bit Station — hardware specs, shipping, software, and support. Can’t find your answer? Reach out directly.
+        </EverythingYouNeedToKnowAboutBitStationHardwareSpecsShippingS>
+        <Stack
+            nodeId="HHnK7vzi7"
+            width="fit-content"
+            height="fit-content"
+            link="/#contact-section"
+            <!-- background color string or project color style path (if starts with /) -->
+            backgroundColor="/Card Background"
+            borderRadius="12px"
+            layout="stack"
+            gap="10px"
+            padding="14px 20px 14px 20px"
+            stackDirection="horizontal"
+            stackDistribution="start"
+            stackAlignment="center"
+        >
+          <Mail
+              nodeId="xu2ErcyQQ"
+              width="16px"
+              height="16px"
+              aspectRatio="1"
+              P_DcoRcrY="rgba(255, 255, 255, 0.5)"
+              JEeZYcamG="2"
+           />
+          <HelloBitstationGg
+              nodeId="MUr06zs9V"
+              width="fit-content"
+              height="fit-content"
+              font="Inter-Medium"
+          >
+            hello@bitstation.gg
+          </HelloBitstationGg>
+        </Stack>
+      </FaqLeft>
+      <FaqRight
+          nodeId="rlxcA5Lz5"
+          width="1fr"
+          height="fit-content"
+          layout="stack"
+          stackDirection="vertical"
+          stackDistribution="start"
+          stackAlignment="start"
+      >
+        <Accordion
+            nodeId="A1D5rW9EW"
+            width="1fr"
+            height="fit-content"
+            maxWidth="100%"
+            layout="stack"
+            gap="8px"
+            stackDirection="vertical"
+            stackDistribution="start"
+            stackAlignment="center"
+        >
+          <Question
+              nodeId="na7fDMgfp"
+              width="1fr"
+              height="fit-content"
+              <!-- the component id this instance uses -->
+              componentId="pDUJ3HOGO"
+              variant="NiapDxJgT"
+              ODHNzffw0="What is the Bit Station GX-1?"
+              uTc76Fw5X="The Bit Station GX-1 is our flagship portable gaming console, featuring a 7" OLED display at 144Hz, a 12-core CPU with dedicated GPU, 16GB RAM, and up to 512GB NVMe storage. Designed for gaming anywhere, without compromise."
+           />
+          <Question
+              nodeId="P1C6rdC5o"
+              width="1fr"
+              height="fit-content"
+              <!-- the component id this instance uses -->
+              componentId="pDUJ3HOGO"
+              variant="NiapDxJgT"
+              ODHNzffw0="When will it ship?"
+              uTc76Fw5X="Early Access units ship starting Q3 2025. All backers who completed checkout before June 30, 2025 are guaranteed priority shipping. Retail availability begins Q1 2026."
+           />
+          <Question
+              nodeId="bdSf6tr6B"
+              width="1fr"
+              height="fit-content"
+              <!-- the component id this instance uses -->
+              componentId="pDUJ3HOGO"
+              variant="NiapDxJgT"
+              ODHNzffw0="Does it support PC games and Android?"
+              uTc76Fw5X="Yes. The GX-1 runs a custom Android-based OS optimized for gaming, with native Steam Link support, Xbox Cloud Gaming, and direct APK sideloading. You can also mirror or stream from any desktop PC via Wi-Fi 6."
+           />
+          <Question
+              nodeId="MwN1LllRS"
+              width="1fr"
+              height="fit-content"
+              <!-- the component id this instance uses -->
+              componentId="pDUJ3HOGO"
+              variant="NiapDxJgT"
+              ODHNzffw0="What is the battery life?"
+              uTc76Fw5X="The GX-1 packs a 6,700mAh battery delivering up to 12 hours of moderate gameplay or 8 hours of AAA titles. It supports 45W fast charging — from zero to 80% in under 40 minutes."
+           />
+          <Question
+              nodeId="GkSUFXbzM"
+              width="1fr"
+              height="fit-content"
+              <!-- the component id this instance uses -->
+              componentId="pDUJ3HOGO"
+              variant="NiapDxJgT"
+              ODHNzffw0="Is there a warranty and return policy?"
+              uTc76Fw5X="All units come with a 2-year manufacturer warranty covering hardware defects. We also offer a 30-day no-questions-asked return policy — if you're not thrilled with your purchase, we'll make it right."
+           />
+          <Question
+              nodeId="PTKuALOs0"
+              width="1fr"
+              height="fit-content"
+              <!-- the component id this instance uses -->
+              componentId="pDUJ3HOGO"
+              variant="NiapDxJgT"
+              ODHNzffw0="What controllers and accessories are compatible?"
+              uTc76Fw5X="The GX-1 works with any Bluetooth HID controller, including Xbox Series, DualSense, and 8BitDo devices. The USB-C port supports wired controllers and our upcoming Bit Station Pro Grip accessory, which adds hall-effect triggers and programmable back paddles."
+           />
+          <Question
+              nodeId="ZWqGJ7hPd"
+              width="1fr"
+              height="fit-content"
+              <!-- the component id this instance uses -->
+              componentId="pDUJ3HOGO"
+              variant="NiapDxJgT"
+              ODHNzffw0="Can I install my own apps and emulators?"
+              uTc76Fw5X="Yes. The GX-1 runs an open Android-based OS and supports full APK sideloading out of the box — no unlocking required. Retroarch, Dolphin, PPSSPP, and most major emulators run natively with hardware-accelerated graphics."
+           />
+          <Question
+              nodeId="peNopvcLB"
+              width="1fr"
+              height="fit-content"
+              <!-- the component id this instance uses -->
+              componentId="pDUJ3HOGO"
+              variant="NiapDxJgT"
+              ODHNzffw0="How are software updates handled?"
+              uTc76Fw5X="System updates are delivered over-the-air and can be set to automatic or manual. We commitment to OS updates for a minimum of 4 years from launch, plus security patches for 6 years. Major feature drops are released quarterly."
+           />
+          <Question
+              nodeId="clOgElAGH"
+              width="1fr"
+              height="fit-content"
+              <!-- the component id this instance uses -->
+              componentId="pDUJ3HOGO"
+              variant="NiapDxJgT"
+              ODHNzffw0="Is local multiplayer supported?"
+              uTc76Fw5X="Absolutely. Up to 4 players can connect controllers over Bluetooth simultaneously. For two-player local co-op on one screen, the GX-1 supports split-screen mode in supported titles. You can also mirror to any TV or monitor via USB-C DisplayPort out."
+           />
+        </Accordion>
+      </FaqRight>
+    </FaqInner>
+  </FaQs>
+  <Contact
+      nodeId="bokEdOvEU"
+      width="100%"
+      height="fit-content"
+      <!-- background color string or project color style path (if starts with /) -->
+      backgroundColor="/Background 3"
+      overflow="clip"
+      layout="stack"
+      padding="100px 80px 100px 80px"
+      stackDirection="vertical"
+      stackDistribution="start"
+      stackAlignment="center"
+  >
+    <ContactCols
+        nodeId="G7ADtZ11q"
+        width="100%"
+        height="fit-content"
+        maxWidth="1200px"
+        layout="stack"
+        gap="80px"
+        stackDirection="horizontal"
+        stackDistribution="start"
+        stackAlignment="start"
+    >
+      <ContactLeft
+          nodeId="hpMBbtUmY"
+          width="400px"
+          height="fit-content"
+          layout="stack"
+          gap="40px"
+          stackDirection="vertical"
+          stackDistribution="start"
+          stackAlignment="start"
+      >
+        <Stack
+            nodeId="jqWoIcDbW"
+            width="100%"
+            height="fit-content"
+            layout="stack"
+            gap="20px"
+            stackDirection="vertical"
+            stackDistribution="start"
+            stackAlignment="start"
+        >
+          <Stack
+              nodeId="i1DiiF4PA"
+              width="fit-content"
+              height="fit-content"
+              <!-- background color string or project color style path (if starts with /) -->
+              backgroundColor="rgba(255,255,255,0.06)"
+              borderRadius="100px"
+              layout="stack"
+              padding="6px 14px 6px 14px"
+              stackDirection="horizontal"
+              stackDistribution="center"
+              stackAlignment="center"
+          >
+            <Contact
+                nodeId="sY0jIoCuA"
+                width="fit-content"
+                height="fit-content"
+                font="Inter-Medium"
+            >
+              Contact
+            </Contact>
+          </Stack>
+          <GetInTouch
+              nodeId="i7NajLUu7"
+              width="100%"
+              height="fit-content"
+              <!-- project text style path, always starts with / -->
+              inlineTextStyle="/Section 1"
+          >
+            Get in Touch.
+          </GetInTouch>
+          <QuestionsPartnershipsOrPressInquiriesWeReadEveryMessageExpec
+              nodeId="PJIqTs_qG"
+              width="100%"
+              height="fit-content"
+              maxWidth="360px"
+              <!-- project text style path, always starts with / -->
+              inlineTextStyle="/Body"
+          >
+            Questions, partnerships, or press inquiries — we read every message. Expect a reply within 48 hours.
+          </QuestionsPartnershipsOrPressInquiriesWeReadEveryMessageExpec>
+        </Stack>
+        <Stack
+            nodeId="BCwGeoy6d"
+            width="100%"
+            height="fit-content"
+            layout="stack"
+            gap="12px"
+            stackDirection="vertical"
+            stackDistribution="start"
+            stackAlignment="start"
+        >
+          <Stack
+              nodeId="Ta8FK_mra"
+              width="100%"
+              height="fit-content"
+              <!-- background color string or project color style path (if starts with /) -->
+              backgroundColor="/Card Background"
+              borderRadius="12px"
+              layout="stack"
+              gap="16px"
+              padding="18px 20px 18px 20px"
+              stackDirection="horizontal"
+              stackDistribution="start"
+              stackAlignment="center"
+          >
+            <Stack
+                nodeId="PXWY3BJkS"
+                width="40px"
+                height="40px"
+                <!-- background color string or project color style path (if starts with /) -->
+                backgroundColor="rgba(255,255,255,0.08)"
+                borderRadius="10px"
+                layout="stack"
+                stackDirection="horizontal"
+                stackDistribution="center"
+                stackAlignment="center"
+            >
+              <Mail
+                  nodeId="ga1qpdrIe"
+                  width="18px"
+                  height="18px"
+                  aspectRatio="1"
+                  P_DcoRcrY="rgba(244, 242, 238, 0.7)"
+                  JEeZYcamG="2"
+               />
+            </Stack>
+            <Stack
+                nodeId="b0BLV_OR8"
+                width="1fr"
+                height="fit-content"
+                layout="stack"
+                gap="4px"
+                stackDirection="vertical"
+                stackDistribution="start"
+                stackAlignment="start"
+            >
+              <Email
+                  nodeId="btZfXJqSG"
+                  width="fit-content"
+                  height="fit-content"
+                  font="Inter-Medium"
+              >
+                Email
+              </Email>
+              <HelloBitstationGg
+                  nodeId="Im0BW8S2L"
+                  width="fit-content"
+                  height="fit-content"
+                  font="Inter"
+              >
+                hello@bitstation.gg
+              </HelloBitstationGg>
+            </Stack>
+          </Stack>
+          <Stack
+              nodeId="zyCBjk2sP"
+              width="100%"
+              height="fit-content"
+              <!-- background color string or project color style path (if starts with /) -->
+              backgroundColor="/Card Background"
+              borderRadius="12px"
+              layout="stack"
+              gap="16px"
+              padding="18px 20px 18px 20px"
+              stackDirection="horizontal"
+              stackDistribution="start"
+              stackAlignment="center"
+          >
+            <Stack
+                nodeId="vTho_QHpf"
+                width="40px"
+                height="40px"
+                <!-- background color string or project color style path (if starts with /) -->
+                backgroundColor="rgba(255,255,255,0.08)"
+                borderRadius="10px"
+                layout="stack"
+                stackDirection="horizontal"
+                stackDistribution="center"
+                stackAlignment="center"
+            >
+              <Clock
+                  nodeId="i0VWvlbsR"
+                  width="18px"
+                  height="18px"
+                  aspectRatio="1"
+                  P_DcoRcrY="rgba(244, 242, 238, 0.7)"
+                  JEeZYcamG="2"
+               />
+            </Stack>
+            <Stack
+                nodeId="AUPPQrzrr"
+                width="1fr"
+                height="fit-content"
+                layout="stack"
+                gap="4px"
+                stackDirection="vertical"
+                stackDistribution="start"
+                stackAlignment="start"
+            >
+              <SupportHours
+                  nodeId="g1lgtaL7b"
+                  width="fit-content"
+                  height="fit-content"
+                  font="Inter-Medium"
+              >
+                Support Hours
+              </SupportHours>
+              <MonFri9Am6PmEst
+                  nodeId="mwtLtt9IQ"
+                  width="fit-content"
+                  height="fit-content"
+                  font="Inter"
+              >
+                Mon–Fri, 9 am–6 pm EST
+              </MonFri9Am6PmEst>
+            </Stack>
+          </Stack>
+          <Stack
+              nodeId="mcxiP0y08"
+              width="100%"
+              height="fit-content"
+              <!-- background color string or project color style path (if starts with /) -->
+              backgroundColor="/Card Background"
+              borderRadius="12px"
+              layout="stack"
+              gap="16px"
+              padding="18px 20px 18px 20px"
+              stackDirection="horizontal"
+              stackDistribution="start"
+              stackAlignment="center"
+          >
+            <Stack
+                nodeId="kE0uAx7ZB"
+                width="40px"
+                height="40px"
+                <!-- background color string or project color style path (if starts with /) -->
+                backgroundColor="rgba(255,255,255,0.08)"
+                borderRadius="10px"
+                layout="stack"
+                stackDirection="horizontal"
+                stackDistribution="center"
+                stackAlignment="center"
+            >
+              <Headphones
+                  nodeId="XyPXtc8CW"
+                  width="18px"
+                  height="18px"
+                  aspectRatio="1"
+                  P_DcoRcrY="rgba(244, 242, 238, 0.7)"
+                  JEeZYcamG="2"
+               />
+            </Stack>
+            <Stack
+                nodeId="Dki1JBPSR"
+                width="1fr"
+                height="fit-content"
+                layout="stack"
+                gap="4px"
+                stackDirection="vertical"
+                stackDistribution="start"
+                stackAlignment="start"
+            >
+              <Community
+                  nodeId="Ib6Q1LZ0S"
+                  width="fit-content"
+                  height="fit-content"
+                  font="Inter-Medium"
+              >
+                Community
+              </Community>
+              <JoinUsOnDiscord
+                  nodeId="zQVOEvAyd"
+                  width="fit-content"
+                  height="fit-content"
+                  font="Inter"
+              >
+                Join us on Discord
+              </JoinUsOnDiscord>
+            </Stack>
+          </Stack>
+        </Stack>
+      </ContactLeft>
+      <ContactRight
+          nodeId="lZoCkANrJ"
+          width="1fr"
+          height="fit-content"
+          layout="stack"
+          stackDirection="vertical"
+          stackDistribution="start"
+          stackAlignment="start"
+      >
+        <Form
+            nodeId="VvYqXzFtd"
+            width="1fr"
+            height="fit-content"
+            maxWidth="100%"
+            <!-- background color string or project color style path (if starts with /) -->
+            backgroundColor="/Card Background"
+            borderRadius="16px"
+            layout="stack"
+            gap="16px"
+            padding="40px"
+            stackDirection="vertical"
+            stackDistribution="start"
+            stackAlignment="start"
+        >
+          <Label
+              nodeId="ciE4NSSp0"
+              width="1fr"
+              height="fit-content"
+              layout="stack"
+              gap="8px"
+              stackDirection="vertical"
+              stackDistribution="start"
+              stackAlignment="start"
+          >
+            <YourName
+                nodeId="STjq03fRK"
+                width="fit-content"
+                height="fit-content"
+                <!-- project text style path, always starts with / -->
+                inlineTextStyle="/Overline"
+            >
+              Your Name
+            </YourName>
+          </Label>
+          <Label
+              nodeId="o_XIhI6Sa"
+              width="1fr"
+              height="fit-content"
+              layout="stack"
+              gap="8px"
+              stackDirection="vertical"
+              stackDistribution="start"
+              stackAlignment="start"
+          >
+            <EmailAddress
+                nodeId="LeEOz4bJs"
+                width="fit-content"
+                height="fit-content"
+                <!-- project text style path, always starts with / -->
+                inlineTextStyle="/Overline"
+            >
+              Email Address
+            </EmailAddress>
+          </Label>
+          <Label
+              nodeId="SxcIZCSVO"
+              width="1fr"
+              height="fit-content"
+              layout="stack"
+              gap="8px"
+              stackDirection="vertical"
+              stackDistribution="start"
+              stackAlignment="start"
+          >
+            <Message
+                nodeId="oz2t65AMm"
+                width="fit-content"
+                height="fit-content"
+                <!-- project text style path, always starts with / -->
+                inlineTextStyle="/Overline"
+            >
+              Message
+            </Message>
+          </Label>
+          <SubmitButton
+              nodeId="beaI72y4H"
+              width="1fr"
+              height="fit-content"
+              <!-- the component id this instance uses -->
+              componentId="tTW3BDmvj"
+           />
+        </Form>
+      </ContactRight>
+    </ContactCols>
+  </Contact>
+</Desktop>
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Tablet
+    nodeId="QXy0elzNT"
+    position="absolute"
+    width="810px"
+    height="fit-content"
+    top="0px"
+    left="1300px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgb(255, 255, 255)"
+    overflow="clip"
+    layout="stack"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Phone
+    nodeId="KQU5oaRv8"
+    position="absolute"
+    width="390px"
+    height="fit-content"
+    top="0px"
+    left="2210px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgb(255, 255, 255)"
+    overflow="clip"
+    layout="stack"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<IntegrationGuide
+    nodeId="g8kGPkSeG"
+    position="absolute"
+    width="672px"
+    height="fit-content"
+    top="0px"
+    left="-1188px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgb(0, 0, 0)"
+    borderRadius="6px"
+    overflow="clip"
+    layout="stack"
+    gap="20px"
+    padding="28px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="start"
+>
+  <!-- Call getNodeXml on this node to get more details, character limit was reached -->
+</IntegrationGuide>
+<Bonus
+    nodeId="gUfomyElX"
+    position="absolute"
+    width="332px"
+    height="fit-content"
+    top="0px"
+    left="-414px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgb(0, 0, 0)"
+    borderRadius="10px"
+    overflow="clip"
+    layout="stack"
+    stackDirection="vertical"
+    stackDistribution="center"
+    stackAlignment="center"
+>
+  <!-- Call getNodeXml on this node to get more details, character limit was reached -->
+</Bonus>

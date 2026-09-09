@@ -1,0 +1,13 @@
+# Keep local.settings.json out of zip (secrets)
+local.settings.json
+node_modules/
+
+# Don't ship backend dogfood junk if present
+.python_packages/
+__pycache__/
+.venv/
+bin/
+obj/
+.git/
+.vscode/
+*.md

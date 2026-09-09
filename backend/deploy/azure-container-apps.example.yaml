@@ -1,0 +1,71 @@
+# Example Azure Container Apps config for neoCanvas Express relay (Phase 2).
+# Scale-to-zero: minReplicas: 0 → ~$0 when idle; cold start typically 2–5s.
+#
+# Prerequisites:
+# - Container image pushed to ACR (or other registry)
+# - Durable storage: Azure Database for PostgreSQL (preferred) OR Azure Files
+#   mounted at /app/data when using SQLite (single replica only)
+# - Env secrets: JWT_SECRET, INTERNAL_API_KEY, FAL_KEY (if needed), etc.
+#
+# Apply via Azure CLI / Bicep / Terraform — this file is documentation-shaped YAML.
+
+properties:
+  environmentId: /subscriptions/<sub>/resourceGroups/<rg>/providers/Microsoft.App/managedEnvironments/<env>
+  configuration:
+    ingress:
+      external: true
+      targetPort: 3000
+      transport: auto
+      allowInsecure: false
+    secrets:
+      - name: jwt-secret
+        # value from Key Vault / CLI
+      - name: internal-api-key
+      - name: database-url
+        # postgresql://user:pass@host:5432/neocanvas  (preferred for multi-replica)
+    registries:
+      - server: <acr>.azurecr.io
+        identity: system
+  template:
+    containers:
+      - name: neocanvas-relay
+        image: <acr>.azurecr.io/neocanvas-backend:latest
+        resources:
+          cpu: 0.5
+          memory: 1Gi
+        env:
+          - name: PORT
+            value: "3000"
+          - name: NODE_ENV
+            value: production
+          - name: PUBLIC_BASE_URL
+            value: https://relay.neocanvas.com
+          - name: PREMIUM_GATE_ENABLED
+            value: "1"
+          - name: PREMIUM_ART_COLLECTIONS
+            value: "1"
+          - name: JWT_SECRET
+            secretRef: jwt-secret
+          - name: INTERNAL_API_KEY
+            secretRef: internal-api-key
+          - name: DATABASE_URL
+            secretRef: database-url
+          # If using SQLite + Azure Files instead of Postgres:
+          # - name: SQLITE_PATH
+          #   value: /app/data/frame.db
+        # volumeMounts:
+        #   - volumeName: data
+        #     mountPath: /app/data
+    # scale:
+    scale:
+      minReplicas: 0
+      maxReplicas: 3
+      rules:
+        - name: http-scale
+          http:
+            metadata:
+              concurrentRequests: "20"
+    # volumes:
+    #   - name: data
+    #     storageType: AzureFile
+    #     storageName: neocanvas-data

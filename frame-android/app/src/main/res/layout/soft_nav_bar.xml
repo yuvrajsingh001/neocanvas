@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/softNavRoot"
+    android:layout_width="match_parent"
+    android:layout_height="48dp"
+    android:background="@color/panel"
+    android:elevation="4dp"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:paddingLeft="24dp"
+    android:paddingRight="24dp">
+
+    <Button
+        android:id="@+id/btnSoftBack"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="@android:color/transparent"
+        android:fontFamily="@font/ibm_plex_sans_medium"
+        android:text="◁ Back"
+        android:textAllCaps="false"
+        android:textColor="@color/ink"
+        android:textSize="15sp" />
+
+    <Button
+        android:id="@+id/btnSoftHome"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="@android:color/transparent"
+        android:fontFamily="@font/ibm_plex_sans_semibold"
+        android:text="○ Home"
+        android:textAllCaps="false"
+        android:textColor="@color/accent"
+        android:textSize="15sp" />
+
+    <Button
+        android:id="@+id/btnSoftRecents"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="@android:color/transparent"
+        android:fontFamily="@font/ibm_plex_sans_medium"
+        android:text="▢ Recents"
+        android:textAllCaps="false"
+        android:textColor="@color/ink"
+        android:textSize="15sp" />
+</LinearLayout>

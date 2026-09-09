@@ -1,0 +1,27 @@
+# neoCanvas boot - bind anim early; fast launcher handoff via boot-watchdog.sh
+# Ramdisk copy lives at /init.frame.rc on device (boot.img patch).
+
+on post-fs-data
+    exec -- /system/bin/mount -o bind /data/local/bootanimation.zip /system/media/bootanimation.zip
+    setprop persist.sys.nobootanimation 0
+    setprop debug.sf.nobootanimation 0
+
+service boot_watchdog /system/bin/sh /data/local/boot-watchdog.sh
+    class main
+    user root
+    group root
+    oneshot
+    disabled
+
+service frame_mute /system/bin/sh /data/local/frame-mute.sh
+    class main
+    user root
+    group root
+    oneshot
+    disabled
+
+on property:init.svc.bootanim=running
+    start boot_watchdog
+
+on property:sys.boot_completed=1
+    start frame_mute

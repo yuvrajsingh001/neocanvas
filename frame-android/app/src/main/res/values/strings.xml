@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">neoCanvas</string>
+    <string name="open_oem_stock_label">OEM stock app</string>
+    <string name="pairing_title">Add companion</string>
+    <string name="pairing_local_hint">Open neoCanvas on your phone · same Wi‑Fi.\nEnter this PIN · refreshes in %1$d:%2$02d</string>
+    <string name="pairing_local_hint_fallback">Open neoCanvas on your phone · same Wi‑Fi.\nEnter this 4-digit PIN. It refreshes every 10 minutes.</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_hub_title">Settings</string>
+    <string name="home_title">This frame</string>
+    <string name="empty_library">Nothing on the wall yet.\nAdd a companion to send photos.</string>
+    <string name="back">Back</string>
+    <string name="menu_open">Open menu</string>
+    <string name="continue_label">Continue</string>
+    <string name="skip_label">Skip</string>
+    <string name="done_label">Done</string>
+    <string name="return_to_slideshow">Return to slideshow</string>
+    <string name="return_home">Back to home</string>
+    <string name="wifi_return_hint">Opening system Wi‑Fi leaves this app. neoCanvas will return in about 45 seconds, or use ← Back.</string>
+    <string name="soft_nav_description">Shows Back, Home, and Recents buttons. Needed because this frame firmware has no system navigation bar.</string>
+    <string name="soft_nav_accessibility_label">neoCanvas soft navigation</string>
+
+    <string name="welcome_eyebrow">Welcome</string>
+    <string name="welcome_title">Your wall, quietly.</string>
+    <string name="welcome_body">neoCanvas turns this screen into a living canvas. A few steps and you are ready to pair a phone.</string>
+
+    <string name="language_title">Language</string>
+    <string name="language_body">Choose the language for menus on this frame.</string>
+
+    <string name="wifi_title">Wi‑Fi</string>
+    <string name="wifi_body">Connect this frame to your network so companions can sync photos and updates.</string>
+    <string name="wifi_open">Open Wi‑Fi settings</string>
+
+    <string name="datetime_title">Date &amp; time</string>
+    <string name="datetime_body">Confirm the clock and time zone so sleep schedules and captions stay accurate.</string>
+    <string name="datetime_open">Open date &amp; time</string>
+
+    <string name="update_title">Updates</string>
+    <string name="update_body">We will check for a neoCanvas update. You can install now or continue and check later in Settings.</string>
+    <string name="update_check">Check for update</string>
+
+    <string name="restore_title">Setup</string>
+    <string name="restore_body">Restore from a backup, or start fresh on this frame.</string>
+    <string name="restore_fresh">Start fresh</string>
+    <string name="restore_backup">Restore from backup</string>
+
+    <string name="name_title">Name this frame</string>
+    <string name="name_body">A short name helps when you have more than one canvas.</string>
+    <string name="name_hint">e.g. Living Room</string>
+
+    <string name="location_title">Where does it live?</string>
+    <string name="location_body">Pick a room so companions know which wall they are sending to.</string>
+
+    <string name="pair_splash_title">Add a companion</string>
+    <string name="pair_splash_body">On your phone, open neoCanvas → Devices → Add frame. Stay on the same Wi‑Fi, then enter the 4-digit PIN shown next. You can also do this anytime from Home.</string>
+    <string name="pair_splash_cta">Show pairing code</string>
+    <string name="pair_splash_later">Go to home</string>
+
+    <string name="hub_add_companion">Add companion</string>
+    <string name="hub_settings">Settings</string>
+    <string name="hub_power_off">Power off</string>
+    <string name="hub_slideshow">Slideshow</string>
+    <string name="hub_tagline">Phone to wall — quietly.</string>
+
+    <string name="photo_options_eyebrow">This photo</string>
+    <string name="photo_options_title">Options</string>
+    <string name="photo_scale_fill">Fill</string>
+    <string name="photo_scale_fit">Fit</string>
+    <string name="photo_delete">Delete</string>
+    <string name="photo_dismiss">Close</string>
+    <string name="weather_city_hint">e.g. Sydney</string>
+
+    <string name="slideshow_autoplay">Autoplay</string>
+    <string name="slideshow_voice">Voice / captions (coming soon)</string>
+    <string name="slideshow_interval">Delay between photos (seconds)</string>
+
+    <string name="power_off_title">Power off?</string>
+    <string name="power_off_body">This frame will sleep the display. Unplug or use the hardware power button for a full shutdown if needed.</string>
+    <string name="power_off_confirm">Sleep display</string>
+    <string name="power_off_cancel">Cancel</string>
+
+    <string name="settings_this_frame">This frame</string>
+    <string name="settings_my_photos">My photos</string>
+    <string name="settings_manage_space">Manage space</string>
+    <string name="settings_companions">Companions</string>
+    <string name="settings_display">Display</string>
+    <string name="settings_slideshow">Slideshow</string>
+    <string name="settings_wifi">Wi‑Fi</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_backup">Backup &amp; restore</string>
+    <string name="settings_help">Help</string>
+    <string name="settings_about">About</string>
+
+    <string name="backup_stub">Local backup export arrives in a later build. For now you can start fresh from This frame → Factory reset.</string>
+    <string name="notifications_stub">Frame notifications stay quiet by default. Alerts for pairing and updates will land here.</string>
+    <string name="help_body">Need a hand? Pair from Home → Add companion. Sync from Settings → Slideshow → Sync now. Wi‑Fi opens system settings and returns automatically.</string>
+    <string name="about_body">neoCanvas Frame %1$s\nCompanion for your digital canvas.\nCatalog art courtesy of open museum APIs when sent from phone.</string>
+
+    <string-array name="frame_languages">
+        <item>English</item>
+        <item>Español</item>
+        <item>Français</item>
+        <item>Deutsch</item>
+        <item>Italiano</item>
+        <item>Português</item>
+        <item>Nederlands</item>
+        <item>Polski</item>
+        <item>日本語</item>
+        <item>简体中文</item>
+        <item>한국어</item>
+    </string-array>
+
+    <string-array name="frame_timezones">
+        <item>New York (EST UTC-5)</item>
+        <item>Chicago (CST UTC-6)</item>
+        <item>Denver (MST UTC-7)</item>
+        <item>Los Angeles (PST UTC-8)</item>
+        <item>London (GMT UTC+0)</item>
+        <item>Paris (CET UTC+1)</item>
+        <item>Dubai (GST UTC+4)</item>
+        <item>India (IST UTC+5:30)</item>
+        <item>Singapore (UTC+8)</item>
+        <item>Tokyo (JST UTC+9)</item>
+        <item>Sydney (AEST UTC+10)</item>
+        <item>Auckland (NZST UTC+12)</item>
+    </string-array>
+
+    <string-array name="frame_timezone_ids">
+        <item>America/New_York</item>
+        <item>America/Chicago</item>
+        <item>America/Denver</item>
+        <item>America/Los_Angeles</item>
+        <item>Europe/London</item>
+        <item>Europe/Paris</item>
+        <item>Asia/Dubai</item>
+        <item>Asia/Kolkata</item>
+        <item>Asia/Singapore</item>
+        <item>Asia/Tokyo</item>
+        <item>Australia/Sydney</item>
+        <item>Pacific/Auckland</item>
+    </string-array>
+
+    <string-array name="frame_locations">
+        <item>Living Room</item>
+        <item>Bedroom</item>
+        <item>Kids Room</item>
+        <item>Hallway</item>
+        <item>Office</item>
+        <item>Kitchen</item>
+        <item>Other</item>
+    </string-array>
+</resources>

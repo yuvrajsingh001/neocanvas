@@ -1,0 +1,7 @@
+local.settings.json
+node_modules/
+.python_packages/
+__pycache__/
+.venv/
+bin/
+obj/

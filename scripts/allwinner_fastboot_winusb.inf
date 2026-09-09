@@ -1,0 +1,35 @@
+; Allwinner Android Bootloader (fastboot) — WinUSB binding for VID_1F3A&PID_1010
+[Version]
+Signature   = "$Windows NT$"
+Class       = USBDevice
+ClassGuid   = {88BAE032-5A81-49f0-BC3D-A4FF138216D6}
+Provider    = %ManufacturerName%
+CatalogFile = 
+DriverVer   = 08/08/2026,1.0.0.0
+
+[Manufacturer]
+%ManufacturerName% = DeviceList,NTamd64,NTarm64
+
+[DeviceList.NTamd64]
+%DeviceName% = USB_Install, USB\VID_1F3A&PID_1010
+
+[DeviceList.NTarm64]
+%DeviceName% = USB_Install, USB\VID_1F3A&PID_1010
+
+[USB_Install]
+Include = winusb.inf
+Needs   = WINUSB.NT
+
+[USB_Install.Services]
+Include = winusb.inf
+Needs   = WINUSB.NT.Services
+
+[USB_Install.HW]
+AddReg = Dev_AddReg
+
+[Dev_AddReg]
+HKR,,DeviceInterfaceGUIDs,0x10000,"{F72FE0D4-CBCB-407d-8814-9ED673D0DD6B}"
+
+[Strings]
+ManufacturerName = "Google, Inc."
+DeviceName = "Android Bootloader Interface (Allwinner)"

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.frameapp.kiosk.AtmosphereView
+        android:id="@+id/atmosphereBg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="48dp"
+        android:paddingTop="28dp"
+        android:paddingBottom="72dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:paddingEnd="24dp">
+
+            <TextView
+                android:id="@+id/wordmark"
+                style="@style/Text.NeoCanvas.Wordmark"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingTop="8dp"
+                android:text="@string/app_name" />
+
+            <TextView
+                android:id="@+id/frameLabel"
+                style="@style/Text.NeoCanvas.Title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="@string/home_title"
+                android:textSize="32sp" />
+
+            <TextView
+                android:id="@+id/tagline"
+                style="@style/Text.NeoCanvas.Subtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/hub_tagline" />
+
+            <TextView
+                android:id="@+id/metaLine"
+                style="@style/Text.NeoCanvas.Eyebrow"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:textColor="@color/subtle" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <Button
+                android:id="@+id/btnAddCompanion"
+                style="@style/Widget.NeoCanvas.Button.Primary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="60dp"
+                android:text="@string/hub_add_companion" />
+
+            <Button
+                android:id="@+id/btnSettings"
+                style="@style/Widget.NeoCanvas.Button.Ghost"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:minHeight="56dp"
+                android:text="@string/hub_settings" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

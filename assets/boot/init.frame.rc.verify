@@ -1,0 +1,17 @@
+# neoCanvas — bind custom boot animation + mute OEM after boot completes.
+# Do NOT start frame_mute while bootanim is running — early pm/am hangs boot.
+
+on post-fs-data
+    exec -- /system/bin/mount -o bind /data/local/bootanimation.zip /system/media/bootanimation.zip
+    setprop persist.sys.nobootanimation 0
+    setprop debug.sf.nobootanimation 0
+
+service frame_mute /system/bin/sh /data/local/frame-mute.sh
+    class main
+    user root
+    group root
+    oneshot
+    disabled
+
+on property:sys.boot_completed=1
+    start frame_mute

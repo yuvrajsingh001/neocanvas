@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ═══════════════════════════════════════════════════
+         Base Application Theme
+         ═══════════════════════════════════════════════════ -->
+    <style name="Theme.FrameKiosk" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorPrimaryVariant">@color/accent_soft</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorOnPrimary">@color/on_gold</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/bg</item>
+        <item name="android:windowBackground">@drawable/splash_brand</item>
+        <item name="android:textColorPrimary">@color/ink</item>
+        <item name="android:textColorSecondary">@color/muted</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_regular</item>
+        <item name="fontFamily">@font/ibm_plex_sans_regular</item>
+        <item name="materialButtonStyle">@style/Widget.NeoCanvas.Button.Primary</item>
+    </style>
+
+    <style name="Theme.FrameKiosk.Fullscreen" parent="Theme.FrameKiosk">
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+    <!-- ═══════════════════════════════════════════════════
+         High-Resolution Typography System
+         Crisp, properly scaled typography for the 1280x800 display
+         ═══════════════════════════════════════════════════ -->
+
+    <style name="Text.NeoCanvas" parent="@android:style/TextAppearance">
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_regular</item>
+        <item name="fontFamily">@font/ibm_plex_sans_regular</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <!-- Section eyebrow (uppercase category overline) -->
+    <style name="Text.NeoCanvas.Eyebrow" parent="Text.NeoCanvas">
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/subtle</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_semibold</item>
+        <item name="fontFamily">@font/ibm_plex_sans_semibold</item>
+    </style>
+
+    <!-- Large page title (Space Grotesk) -->
+    <style name="Text.NeoCanvas.Title" parent="Text.NeoCanvas">
+        <item name="android:textSize">28sp</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:fontFamily">@font/space_grotesk_semibold</item>
+        <item name="fontFamily">@font/space_grotesk_semibold</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+
+    <!-- Subtitle / body helper -->
+    <style name="Text.NeoCanvas.Subtitle" parent="Text.NeoCanvas">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/muted</item>
+        <item name="android:lineSpacingMultiplier">1.3</item>
+    </style>
+
+    <!-- App wordmark (Borel script) -->
+    <style name="Text.NeoCanvas.Wordmark" parent="Text.NeoCanvas">
+        <item name="android:textSize">30sp</item>
+        <item name="android:textColor">@color/accent</item>
+        <item name="android:fontFamily">@font/borel_regular</item>
+        <item name="fontFamily">@font/borel_regular</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:letterSpacing">0.01</item>
+    </style>
+
+    <!-- Normal body text -->
+    <style name="Text.NeoCanvas.Body" parent="Text.NeoCanvas">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:lineSpacingMultiplier">1.35</item>
+    </style>
+
+    <!-- Medium-weight body text -->
+    <style name="Text.NeoCanvas.Body.Medium" parent="Text.NeoCanvas.Body">
+        <item name="android:fontFamily">@font/ibm_plex_sans_medium</item>
+        <item name="fontFamily">@font/ibm_plex_sans_medium</item>
+    </style>
+
+    <!-- Small caption text (metadata, status) -->
+    <style name="Text.NeoCanvas.Caption" parent="Text.NeoCanvas">
+        <item name="android:textSize">13.5sp</item>
+        <item name="android:textColor">@color/muted</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_medium</item>
+        <item name="fontFamily">@font/ibm_plex_sans_medium</item>
+    </style>
+
+    <!-- Section label in settings -->
+    <style name="Text.NeoCanvas.SectionLabel" parent="Text.NeoCanvas">
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.06</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/subtle</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_semibold</item>
+        <item name="fontFamily">@font/ibm_plex_sans_semibold</item>
+    </style>
+
+    <!-- Settings field label -->
+    <style name="Text.NeoCanvas.FieldLabel" parent="Text.NeoCanvas">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_medium</item>
+        <item name="fontFamily">@font/ibm_plex_sans_medium</item>
+    </style>
+
+    <!-- Sidebar navigation item text -->
+    <style name="Text.NeoCanvas.NavItem" parent="Text.NeoCanvas">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/muted</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_medium</item>
+        <item name="fontFamily">@font/ibm_plex_sans_medium</item>
+    </style>
+
+    <!-- Active sidebar navigation item text -->
+    <style name="Text.NeoCanvas.NavItem.Active" parent="Text.NeoCanvas.NavItem">
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_semibold</item>
+        <item name="fontFamily">@font/ibm_plex_sans_semibold</item>
+    </style>
+
+    <!-- Overlay pill icon label -->
+    <style name="Text.NeoCanvas.PillLabel" parent="Text.NeoCanvas">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_semibold</item>
+        <item name="fontFamily">@font/ibm_plex_sans_semibold</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <!-- Card heading -->
+    <style name="Text.NeoCanvas.CardHeading" parent="Text.NeoCanvas">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_semibold</item>
+        <item name="fontFamily">@font/ibm_plex_sans_semibold</item>
+    </style>
+
+    <!-- ═══════════════════════════════════════════════════
+         Button Styles
+         ═══════════════════════════════════════════════════ -->
+
+    <style name="Widget.NeoCanvas.Button" parent="Widget.MaterialComponents.Button">
+        <item name="android:minHeight">44dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_medium</item>
+        <item name="fontFamily">@font/ibm_plex_sans_medium</item>
+        <item name="android:letterSpacing">0.01</item>
+        <item name="cornerRadius">14dp</item>
+    </style>
+
+    <style name="Widget.NeoCanvas.Button.Primary" parent="Widget.NeoCanvas.Button">
+        <item name="android:paddingLeft">24dp</item>
+        <item name="android:paddingRight">24dp</item>
+        <item name="android:textColor">@color/on_gold</item>
+        <item name="backgroundTint">@color/accent</item>
+    </style>
+
+    <style name="Widget.NeoCanvas.Button.Ghost" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:minHeight">44dp</item>
+        <item name="android:paddingLeft">24dp</item>
+        <item name="android:paddingRight">24dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_medium</item>
+        <item name="fontFamily">@font/ibm_plex_sans_medium</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="strokeColor">@color/border</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="backgroundTint">@color/panel</item>
+    </style>
+
+    <style name="Widget.NeoCanvas.Button.Danger" parent="Widget.NeoCanvas.Button.Ghost">
+        <item name="android:textColor">@color/danger</item>
+        <item name="strokeColor">@color/danger</item>
+    </style>
+</resources>

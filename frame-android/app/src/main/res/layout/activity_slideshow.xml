@@ -1,0 +1,529 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    android:keepScreenOn="true">
+
+    <ImageView
+        android:id="@+id/photoView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/black"
+        android:clickable="true"
+        android:contentDescription="@string/app_name"
+        android:focusable="true"
+        android:scaleType="centerCrop"
+        android:visibility="gone" />
+
+    <FrameLayout
+        android:id="@+id/playerClip"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/black"
+        android:clickable="true"
+        android:clipChildren="true"
+        android:focusable="true"
+        android:visibility="gone">
+
+        <androidx.media3.ui.PlayerView
+            android:id="@+id/playerView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/black"
+            app:shutter_background_color="@color/black"
+            app:resize_mode="zoom"
+            app:use_controller="false" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:id="@+id/statusBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|end"
+        android:gravity="end"
+        android:orientation="vertical"
+        android:paddingHorizontal="28dp"
+        android:paddingTop="22dp"
+        android:paddingBottom="8dp">
+
+        <TextView
+            android:id="@+id/clockText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/space_grotesk_semibold"
+            android:includeFontPadding="false"
+            android:letterSpacing="-0.02"
+            android:shadowColor="#B3000000"
+            android:shadowDx="1"
+            android:shadowDy="1"
+            android:shadowRadius="4"
+            android:textColor="@color/white"
+            android:textSize="54sp"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/weatherText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:fontFamily="@font/ibm_plex_sans_medium"
+            android:includeFontPadding="false"
+            android:shadowColor="#B3000000"
+            android:shadowDx="1"
+            android:shadowDy="1"
+            android:shadowRadius="4"
+            android:textColor="@color/white"
+            android:textSize="28sp"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/captionOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:fontFamily="@font/ibm_plex_sans_medium"
+        android:includeFontPadding="false"
+        android:paddingHorizontal="28dp"
+        android:paddingBottom="28dp"
+        android:shadowColor="#B3000000"
+        android:shadowDx="1"
+        android:shadowDy="1"
+        android:shadowRadius="4"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/emptyText"
+        style="@style/Text.NeoCanvas.Subtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:padding="24dp"
+        android:text="@string/empty_library"
+        android:textSize="18sp"
+        android:visibility="gone" />
+
+    <!-- Invisible wake target while display is asleep -->
+    <View
+        android:id="@+id/sleepTouchCatcher"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@android:color/transparent"
+        android:clickable="true"
+        android:focusable="true"
+        android:visibility="gone" />
+
+    <!-- Overlay: dual-pill neoCanvas controls -->
+    <FrameLayout
+        android:id="@+id/overlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/scrim"
+        android:clickable="true"
+        android:focusable="true"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:id="@+id/overlayContainer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top|center_horizontal"
+            android:layout_marginTop="28dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- ══════ Upper Card: System & Management ══════ -->
+            <LinearLayout
+                android:id="@+id/topPillCard"
+                android:layout_width="640dp"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_overlay_bar"
+                android:elevation="12dp"
+                android:orientation="vertical"
+                android:paddingTop="14dp"
+                android:paddingBottom="12dp"
+                android:paddingHorizontal="20dp">
+
+                <!-- Metadata Row: Wi-Fi · Index · Date -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingBottom="10dp"
+                    android:paddingHorizontal="6dp">
+
+                    <ImageView
+                        android:layout_width="16dp"
+                        android:layout_height="16dp"
+                        android:layout_marginEnd="6dp"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_wifi"
+                        app:tint="@color/subtle" />
+
+                    <TextView
+                        android:id="@+id/overlayWifiStatus"
+                        style="@style/Text.NeoCanvas.Caption"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Wi‑Fi"
+                        android:textColor="@color/subtle" />
+
+                    <TextView
+                        android:id="@+id/overlayMediaInfo"
+                        style="@style/Text.NeoCanvas.Caption"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="center"
+                        android:text="All photos"
+                        android:textColor="@color/subtle" />
+
+                    <TextView
+                        android:id="@+id/overlayDateText"
+                        style="@style/Text.NeoCanvas.Caption"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text=""
+                        android:textColor="@color/subtle" />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/divider" />
+
+                <!-- Action Row -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingTop="10dp">
+
+                    <!-- Add Companion -->
+                    <LinearLayout
+                        android:id="@+id/btnOverlayAddCompanion"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_pill_item"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:paddingVertical="8dp">
+
+                        <ImageView
+                            android:layout_width="26dp"
+                            android:layout_height="26dp"
+                            android:contentDescription="Add companion"
+                            android:src="@drawable/ic_person_add"
+                            app:tint="@color/ink" />
+
+                        <TextView
+                            style="@style/Text.NeoCanvas.PillLabel"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="@string/hub_add_companion" />
+                    </LinearLayout>
+
+                    <!-- Photos -->
+                    <LinearLayout
+                        android:id="@+id/btnOverlayPhotos"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_pill_item"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:paddingVertical="8dp">
+
+                        <ImageView
+                            android:layout_width="26dp"
+                            android:layout_height="26dp"
+                            android:contentDescription="Photos"
+                            android:src="@drawable/ic_grid_photos"
+                            app:tint="@color/ink" />
+
+                        <TextView
+                            style="@style/Text.NeoCanvas.PillLabel"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="My photos" />
+                    </LinearLayout>
+
+                    <!-- Brand Wordmark -->
+                    <TextView
+                        style="@style/Text.NeoCanvas.Wordmark"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1.6"
+                        android:gravity="center"
+                        android:includeFontPadding="false"
+                        android:maxLines="1"
+                        android:singleLine="true"
+                        android:text="@string/app_name"
+                        android:textSize="26sp" />
+
+                    <!-- Settings -->
+                    <LinearLayout
+                        android:id="@+id/btnOverlaySettings"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_pill_item"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:paddingVertical="8dp">
+
+                        <ImageView
+                            android:layout_width="26dp"
+                            android:layout_height="26dp"
+                            android:contentDescription="@string/hub_settings"
+                            android:src="@drawable/ic_settings"
+                            app:tint="@color/ink" />
+
+                        <TextView
+                            style="@style/Text.NeoCanvas.PillLabel"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="@string/hub_settings" />
+                    </LinearLayout>
+
+                    <!-- Power -->
+                    <LinearLayout
+                        android:id="@+id/btnOverlayPower"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_pill_item"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:paddingVertical="8dp">
+
+                        <ImageView
+                            android:layout_width="26dp"
+                            android:layout_height="26dp"
+                            android:contentDescription="@string/hub_power_off"
+                            android:src="@drawable/ic_power"
+                            app:tint="@color/ink" />
+
+                        <TextView
+                            style="@style/Text.NeoCanvas.PillLabel"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="Sleep" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- ══════ Lower Card: Photo Controls ══════ -->
+            <LinearLayout
+                android:id="@+id/bottomPillCard"
+                android:layout_width="640dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/bg_overlay_bar"
+                android:elevation="12dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="20dp"
+                android:paddingVertical="12dp">
+
+                <!-- Adjust -->
+                <LinearLayout
+                    android:id="@+id/btnOverlayScale"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_pill_item"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:paddingVertical="8dp">
+
+                    <ImageView
+                        android:id="@+id/ivScaleIcon"
+                        android:layout_width="26dp"
+                        android:layout_height="26dp"
+                        android:contentDescription="Adjust framing"
+                        android:src="@drawable/ic_aspect_ratio"
+                        app:tint="@color/ink" />
+
+                    <TextView
+                        android:id="@+id/tvScaleLabel"
+                        style="@style/Text.NeoCanvas.PillLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="Adjust" />
+                </LinearLayout>
+
+                <!-- Previous -->
+                <LinearLayout
+                    android:id="@+id/btnOverlayPrev"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_pill_item"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:paddingVertical="8dp">
+
+                    <ImageView
+                        android:layout_width="26dp"
+                        android:layout_height="26dp"
+                        android:contentDescription="Previous"
+                        android:src="@drawable/ic_skip_prev"
+                        app:tint="@color/ink" />
+
+                    <TextView
+                        style="@style/Text.NeoCanvas.PillLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="Previous" />
+                </LinearLayout>
+
+                <!-- Next -->
+                <LinearLayout
+                    android:id="@+id/btnOverlayNext"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_pill_item"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:paddingVertical="8dp">
+
+                    <ImageView
+                        android:layout_width="26dp"
+                        android:layout_height="26dp"
+                        android:contentDescription="Next"
+                        android:src="@drawable/ic_skip_next"
+                        app:tint="@color/ink" />
+
+                    <TextView
+                        style="@style/Text.NeoCanvas.PillLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="Next" />
+                </LinearLayout>
+
+                <!-- Pin / Unpin Focus -->
+                <LinearLayout
+                    android:id="@+id/btnOverlayPin"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_pill_item"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:paddingVertical="8dp">
+
+                    <ImageView
+                        android:id="@+id/ivPinIcon"
+                        android:layout_width="26dp"
+                        android:layout_height="26dp"
+                        android:contentDescription="Pin"
+                        android:src="@drawable/ic_pin"
+                        app:tint="@color/ink" />
+
+                    <TextView
+                        android:id="@+id/tvPinLabel"
+                        style="@style/Text.NeoCanvas.PillLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="Pin" />
+                </LinearLayout>
+
+                <!-- Delete -->
+                <LinearLayout
+                    android:id="@+id/btnOverlayDelete"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_pill_item"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:paddingVertical="8dp">
+
+                    <ImageView
+                        android:layout_width="26dp"
+                        android:layout_height="26dp"
+                        android:contentDescription="@string/photo_delete"
+                        android:src="@drawable/ic_trash"
+                        app:tint="@color/danger" />
+
+                    <TextView
+                        style="@style/Text.NeoCanvas.PillLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="@string/photo_delete"
+                        android:textColor="@color/danger" />
+                </LinearLayout>
+
+                <!-- Close -->
+                <LinearLayout
+                    android:id="@+id/btnOverlayClose"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_pill_item"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:paddingVertical="8dp">
+
+                    <ImageView
+                        android:layout_width="26dp"
+                        android:layout_height="26dp"
+                        android:contentDescription="@string/photo_dismiss"
+                        android:src="@drawable/ic_close_x"
+                        app:tint="@color/muted" />
+
+                    <TextView
+                        style="@style/Text.NeoCanvas.PillLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="@string/photo_dismiss"
+                        android:textColor="@color/muted" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>

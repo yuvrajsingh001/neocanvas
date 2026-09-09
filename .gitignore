@@ -1,0 +1,29 @@
+node_modules/
+.expo/
+dist/
+build/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+scripts/art-data/
+backend/data/
+*.db
+*.apk
+.idea/
+.gradle/
+local.properties
+**/build/
+mobile/.expo/
+*.jks
+*.keystore
+# Azure Functions secrets (service role, fal keys)
+azure-functions/local.settings.json
+# Large / local-only
+backups/
+mobile/neocanvas-release.apk
+mobile/android/
+**/__pycache__/
+.cursor/
+.claude/

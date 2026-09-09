@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="4dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?android:attr/selectableItemBackground"
+    app:cardBackgroundColor="@color/panel"
+    app:cardCornerRadius="10dp"
+    app:cardElevation="2dp">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="96dp">
+
+        <ImageView
+            android:id="@+id/photoThumbnail"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="Photo thumbnail"
+            android:scaleType="centerCrop" />
+
+        <View
+            android:id="@+id/selectionScrim"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#4DC4A265"
+            android:visibility="gone" />
+
+        <!-- Checkbox indicator in top-right -->
+        <ImageView
+            android:id="@+id/ivCheck"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_gravity="top|end"
+            android:layout_margin="6dp"
+            android:contentDescription="Select item"
+            android:src="@drawable/ic_check_circle_empty" />
+
+        <!-- Hidden Badge in top-left -->
+        <TextView
+            android:id="@+id/hiddenBadge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top|start"
+            android:layout_margin="6dp"
+            android:background="@drawable/bg_pill_item"
+            android:backgroundTint="#CC5A6570"
+            android:fontFamily="@font/ibm_plex_sans_semibold"
+            android:includeFontPadding="false"
+            android:paddingHorizontal="6dp"
+            android:paddingVertical="2dp"
+            android:text="HIDDEN"
+            android:textColor="@color/white"
+            android:textSize="9.5sp"
+            android:visibility="gone" />
+
+        <!-- Video Badge indicator in bottom-left -->
+        <LinearLayout
+            android:id="@+id/videoBadge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|start"
+            android:layout_margin="6dp"
+            android:background="@drawable/bg_pill_item"
+            android:backgroundTint="#B3000000"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="6dp"
+            android:paddingVertical="2dp"
+            android:visibility="gone">
+
+            <ImageView
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:src="@drawable/ic_play"
+                app:tint="@color/white" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="3dp"
+                android:fontFamily="@font/ibm_plex_sans_semibold"
+                android:includeFontPadding="false"
+                android:text="VIDEO"
+                android:textColor="@color/white"
+                android:textSize="9.5sp" />
+        </LinearLayout>
+    </FrameLayout>
+</androidx.cardview.widget.CardView>

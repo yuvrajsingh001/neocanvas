@@ -1,0 +1,16 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "JWT_SECRET": "dev-change-me-frame-app-secret",
+    "FAL_KEY": "",
+    "AI_PROVIDER": "fal",
+    "AI_VIDEO_MODEL": "kling25",
+    "CREDITS_API_BASE": "https://api.neocanvas.com",
+    "INTERNAL_API_KEY": "change-me-production-internal-key",
+    "AI_SYNC_IMAGE": "1",
+    "AI_ASYNC_VIDEO": "1",
+    "AI_PROVIDER_NOTE": "Production: AI_PROVIDER=fal and FAL_KEY required. Never use mock."
+  }
+}

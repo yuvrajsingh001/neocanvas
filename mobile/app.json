@@ -1,0 +1,95 @@
+{
+  "expo": {
+    "name": "neoCanvas",
+    "slug": "neocanvas-companion",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "neocanvas",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.neocanvas.companion",
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "neoCanvas discovers your digital frame on the same Wi‑Fi network.",
+        "NSBonjourServices": [
+          "_neocanvas._tcp."
+        ]
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#F0ECE3",
+        "monochromeImage": "./assets/adaptive-icon.png"
+      },
+      "package": "com.neocanvas.companion",
+      "permissions": [
+        "android.permission.INTERNET",
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.ACCESS_WIFI_STATE",
+        "android.permission.CHANGE_WIFI_MULTICAST_STATE",
+        "android.permission.NEARBY_WIFI_DEVICES"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow neoCanvas to select photos and videos to send to your digital canvas."
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Allow neoCanvas to record a spoken prompt."
+        }
+      ],
+      "expo-asset",
+      "expo-font",
+      "expo-video",
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Allow neoCanvas to use the microphone for spoken prompts.",
+          "speechRecognitionPermission": "Allow neoCanvas to turn speech into text."
+        }
+      ],
+      "expo-secure-store",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#F0ECE3"
+        }
+      ],
+      "expo-status-bar",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ],
+      "expo-zeroconf"
+    ],
+    "extra": {
+      "apiBaseUrl": "http://192.168.1.104:3000",
+      "aiApiBaseUrl": "https://neocanvas-ai.azurewebsites.net",
+      "artCatalogUrl": "https://pub-d5a30fc3b8944bcda411863ea59da84c.r2.dev",
+      "supabaseUrl": "https://ihqbrzlwjhrutjquznup.supabase.co",
+      "supabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImlocWJyemx3amhydXRqcXV6bnVwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODg2NjQ5NTIsImV4cCI6MjEwNDI0MDk1Mn0._-qizRMDl94eI5zoj6mU-5djrN-URWHBX7qefT09hiA",
+      "privacyPolicyUrl": "https://neocanvas.com/privacy",
+      "allowDevIap": true,
+      "iapProductIds": [
+        "credits_50",
+        "credits_150",
+        "credits_500"
+      ]
+    }
+  }
+}

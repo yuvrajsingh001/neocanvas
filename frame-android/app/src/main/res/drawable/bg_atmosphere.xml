@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Warm off-white base (#F0ECE3) -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/bg" />
+        </shape>
+    </item>
+
+    <!-- Soft top gold ambient glow (~6% opacity) -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="520dp"
+                android:centerX="50%"
+                android:centerY="0%"
+                android:startColor="#0FC4A265"
+                android:endColor="#00C4A265" />
+        </shape>
+    </item>
+</layer-list>

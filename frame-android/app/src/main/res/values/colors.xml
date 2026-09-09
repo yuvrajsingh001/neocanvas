@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- neoCanvas light museum palette — aligned with mobile/lib/theme.ts lightColors -->
+    <color name="bg">#FFF0ECE3</color>
+    <color name="panel">#FFFAF8F5</color>
+    <color name="elevated">#FFE6E1D6</color>
+    <color name="muted_surface">#FFDCD6C9</color>
+    <color name="black">#FF0B0B09</color>
+    <color name="white">#FFFFFFFF</color>
+    <!-- Primary text / ink on light surfaces -->
+    <color name="ink">#FF0B0B09</color>
+    <color name="muted">#FF706A5F</color>
+    <color name="subtle">#FF8E887E</color>
+    <!-- Gold accent -->
+    <color name="accent">#FFC4A265</color>
+    <color name="accent_soft">#FFD8B97C</color>
+    <color name="accent_muted">#26C4A265</color>
+    <color name="gold">#FFC4A265</color>
+    <color name="gold_muted">#26C4A265</color>
+    <!-- Ink on gold CTAs -->
+    <color name="on_gold">#FF0B0B09</color>
+    <color name="danger">#FFB84040</color>
+    <color name="success">#FFC4A265</color>
+    <color name="warning">#FFD8B97C</color>
+
+    <!-- Dividers & Borders (ink at ~10% / ~6%) -->
+    <color name="border">#1A0B0B09</color>
+    <color name="line">#0F0B0B09</color>
+    <color name="divider">#FFE6E1D6</color>
+
+    <!-- Overlays -->
+    <color name="scrim">#99000000</color>
+    <color name="overlay_card">#FFFAF8F5</color>
+
+    <!-- Storage Chart -->
+    <color name="storage_media">#FFC4A265</color>
+    <color name="storage_system">#FF8E887E</color>
+    <color name="storage_free">#FFDCD6C9</color>
+
+    <!-- Wi-Fi -->
+    <color name="wifi_connected">#FFC4A265</color>
+    <color name="wifi_lock">#FF8E887E</color>
+</resources>
